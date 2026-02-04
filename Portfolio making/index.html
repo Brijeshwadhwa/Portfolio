@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Brijesh Wadhwa | Cybersecurity Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+<style>
+:root{
+  --bg:#0d1117;
+  --card:#161b22;
+  --text:#e6edf3;
+  --accent:#00ff9d;
+}
+
+body.light{
+  --bg:#f6f8fa;
+  --card:#ffffff;
+  --text:#111;
+  --accent:#0077ff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  transition:.3s;
+  line-height:1.6;
+}
+
+#particles-js{
+  position:fixed;
+  width:100%;
+  height:100%;
+  z-index:-1;
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+section{ margin-bottom:90px; }
+
+h2{ margin-bottom:25px; }
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding-top:60px;
+}
+
+.hero h1{
+  font-size:52px;
+  font-weight:700;
+}
+
+/* CARD */
+.card{
+  background:var(--card);
+  padding:22px;
+  border-radius:12px;
+  border:1px solid #222;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 0 18px var(--accent);
+}
+
+/* GRID */
+.grid-2{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
+
+/* PROJECT LAYOUT (clean & stable) */
+.project{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:40px;
+  margin-bottom:80px;
+  align-items:center;
+}
+
+/* IMAGE */
+.preview{
+  width:100%;
+  border-radius:12px;
+  overflow:hidden;
+  border:2px solid var(--accent);
+}
+
+.preview img{
+  width:100%;
+  height:auto;     /* ⭐ IMPORTANT */
+  display:block;
+}
+
+/* DESCRIPTION */
+.content{
+  padding:25px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .project{
+    grid-template-columns:1fr;
+  }
+}
+
+
+
+
+/* BUTTON */
+.btn{
+  display:inline-block;
+  margin-top:10px;
+  padding:8px 14px;
+  background:var(--accent);
+  color:black;
+  border-radius:6px;
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* CONTACT */
+.contact{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:18px;
+}
+
+.contact a{
+  font-size:18px;
+  padding:12px 18px;
+  background:var(--card);
+  border-radius:10px;
+  text-decoration:none;
+  color:var(--text);
+  border:1px solid #222;
+}
+
+.contact a:hover{
+  background:var(--accent);
+  color:black;
+}
+
+/* TOGGLE */
+.toggle{
+  position:fixed;
+  top:15px;
+  right:15px;
+  padding:10px 14px;
+  background:var(--card);
+  color:var(--text);
+  border-radius:8px;
+  cursor:pointer;
+  border:1px solid #222;
+}
+
+@media(max-width:768px){
+  .grid-2,.project{
+    grid-template-columns:1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+<button class="toggle" onclick="toggleMode()">🌙</button>
+
+<div class="container">
+
+<!-- HERO -->
+<section class="hero">
+<h1>Brijesh Wadhwa</h1>
+<p>Cybersecurity Student | Ethical Hacking | Network Security | Secure Systems</p>
+</section>
+
+<!-- ABOUT -->
+<section>
+<h2>About Me</h2>
+<div class="card">
+I am a B.Tech Computer Science Engineering student specializing in Cybersecurity at Lovely Professional University with strong foundations in programming, networking, and information security. I actively build practical tools and enhance my skills through real-world cybersecurity challenges and projects. My passion lies in exploring vulnerabilities, developing secure solutions, and staying updated with emerging threats in the ever-evolving landscape of cybersecurity. I am committed to leveraging my technical expertise to contribute to creating safer digital environments.
+</div>
+</section>
+
+<!-- SKILLS -->
+<section>
+<h2>Skills</h2>
+<div class="grid-2">
+<div class="card"><b>Languages</b><br>C, C++, Python, Java</div>
+<div class="card"><b>Web Technologies</b><br>HTML, CSS, JavaScript</div>
+<div class="card"><b>Tools & Platforms</b><br>Git, GitHub, Wireshark, Shodan</div>
+<div class="card"><b>Soft Skills</b><br>Problem Solving, Teamwork, Communication</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section>
+<h2>Projects</h2>
+
+<div class="project">
+<div class="card content">
+<h3>Password Strength Checker</h3>
+<p>Entropy based password analyzer.</p>
+<a class="btn" href="https://github.com/Brijeshwadhwa/Password_Strength_Checker" target="_blank">GitHub</a>
+</div>
+<!-- <div class="preview">Project Preview</div> -->
+ <div class="preview">
+  <img src="images/password.png" alt="Password Checker Screenshot">
+</div>
+
+</div>
+
+<div class="project">
+<div class="preview">
+  <img src="images/tree.png" alt="Password Checker Screenshot">
+</div>
+
+<div class="card content">
+<h3>Balanced Binary Tree Visualizer</h3>
+<p>Interactive AVL tree visual learning tool.</p>
+<a class="btn" href="https://github.com/Brijeshwadhwa/Balanced-Binary-Tree-Visualizer" target="_blank">GitHub</a>
+</div>
+</div>
+
+<div class="project">
+<div class="card content">
+<h3>Huffman Encoder Decoder</h3>
+<p>Lossless compression using Huffman coding.</p>
+<a class="btn" href="https://github.com/Brijeshwadhwa/Huffman_Encoder_Decoder" target="_blank">GitHub</a>
+</div>
+<div class="preview">
+  <img src="images/huffman.png" alt="Password Checker Screenshot">
+</div>
+
+</div>
+
+<div class="project">
+<div class="preview">
+  <img src="images/deadlock.png" alt="Password Checker Screenshot">
+</div>
+
+<div class="card content">
+<h3>Automated Deadlock Detection</h3>
+<p>Resource allocation graph based deadlock detection system.</p>
+<a class="btn" href="https://github.com/Brijeshwadhwa/Automated-Deadlock-Detection" target="_blank">GitHub</a>
+</div>
+</div>
+
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section>
+<h2>Achievements</h2>
+<div class="grid-2">
+<div class="card">🔥 150+ TryHackMe rooms completed</div>
+<div class="card">💻 200+ LeetCode problems solved</div>
+<div class="card">🛡️ Regular CTF & cybersecurity practice</div>
+<div class="card">📚 Continuous learning in ethical hacking</div>
+</div>
+</section>
+
+<!-- CERTIFICATES -->
+<section>
+<h2>Certificates</h2>
+
+<div class="grid-2">
+
+<div class="card">
+<h3>AI Appreciate – Intel & Digital India</h3>
+<a class="btn" href="certificates/intel-ai.pdf" target="_blank">View Certificate</a>
+</div>
+
+<div class="card">
+<h3>Build Generative AI Apps – Udemy</h3>
+<a class="btn" href="certificates/genai.pdf" target="_blank">View Certificate</a>
+</div>
+
+<div class="card">
+<h3>Computer Programming in C – iamneo</h3>
+<a class="btn" href="certificates/c - programming.pdf" target="_blank">View Certificate</a>
+</div>
+
+<div class="card">
+<h3>Ethical Hacking: Command Injection – Udemy</h3>
+<a class="btn" href="certificates/cybersecurity.pdf" target="_blank">View Certificate</a>
+</div>
+
+
+</div>
+</section>
+
+
+
+
+
+
+<!-- EDUCATION -->
+<section>
+<h2>Education</h2>
+<div class="card">
+Lovely Professional University – B.Tech CSE (Cybersecurity)<br>
+CGPA: 6.68 | Since 2023<br>
+Intermediate: 87.6% | Matriculation: 85.6%
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+<a href="mailto:brijeshwadhwa26@gmail.com">📧 Email</a>
+<a href="tel:+916239980242">📞 +91 6239980242</a>
+<a href="https://github.com/Brijeshwadhwa" target="_blank">🐙 GitHub</a>
+<a href="https://linkedin.com/in/brijeshwadhwa26" target="_blank">🔗 LinkedIn</a>
+<a href="resume.pdf" download>⬇ Resume</a>
+</section>
+
+</div>
+
+<script>
+function toggleMode(){
+ document.body.classList.toggle("light");
+}
+
+particlesJS("particles-js",{
+ particles:{number:{value:70},size:{value:3},move:{speed:2},line_linked:{enable:true}}
+});
+</script>
+
+</body>
+</html>
